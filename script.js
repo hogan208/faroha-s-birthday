@@ -53,7 +53,7 @@ function showGallery() {
         sliderInterval = setInterval(nextPhoto, 3000);
     }
 }
-const text = "You are the best friend ever ❤️";
+const text = "You are the best Girl I Have Ever Met ❤️";
 let i = 0;
 
 function typeWriter() {
@@ -72,7 +72,6 @@ const photos = [
     "image/photo1.jpeg",
     "image/photo2.jpeg",
     "image/photo3.jpeg",
-    "image/photo4.jpeg"
 ];
 let current = 0;
 
